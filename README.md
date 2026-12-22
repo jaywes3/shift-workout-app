@@ -1,6 +1,6 @@
 # Shift — Training Log
 
-A phone-friendly workout tracker for the strength + hockey plan, with a custom Shift app icon. No build step or dependencies are required. Keep `index.html`, `manifest.webmanifest`, `icon.png`, and `icon-180.png` together in the repository root.
+A phone-friendly workout tracker for the strength + hockey plan, with a custom Shift app icon. No build step or dependencies are required. Keep `index.html`, `manifest.webmanifest`, `sw.js`, `icon.png`, `icon-192.png`, and `icon-180.png` together in the repository root.
 
 ## Data and privacy
 
