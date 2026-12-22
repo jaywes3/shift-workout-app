@@ -1,6 +1,6 @@
 # Shift — Training Log
 
-A phone-friendly workout tracker for the strength + hockey plan, with movement-prep prompts, workout logging, recovery check-ins, rule-based progression suggestions, training-week-aware set/effort prescriptions, ACSM-informed progression suggestions with references, and deload/recovery nudges, an optional easy-aerobic logger, and a custom Shift app icon. Set progression waits for training exposure as well as calendar time. No build step or dependencies are required. Keep `index.html`, `manifest.webmanifest`, `sw.js`, `icon.png`, `icon-192.png`, and `icon-180.png` together in the repository root.
+A phone-friendly workout tracker for the strength + hockey plan, with movement-prep prompts, workout logging, recovery check-ins, rule-based progression suggestions, training-week-aware set/effort prescriptions, ACSM-informed progression suggestions with references, and deload/recovery nudges, an optional easy-aerobic logger, and a custom Shift app icon. Set progression waits for training exposure as well as calendar time. Upper sessions include low-load band external rotations for gradual shoulder capacity; modify or omit if symptomatic or not appropriate for prior injury. No build step or dependencies are required. Keep `index.html`, `manifest.webmanifest`, `sw.js`, `icon.png`, `icon-192.png`, and `icon-180.png` together in the repository root.
 
 ## Data and privacy
 
