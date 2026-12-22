@@ -22,7 +22,7 @@ Open `index.html` in a modern browser. For the best phone experience, use the ho
 
 ## Version history and restoring a change
 
-Commit changes to `index.html` to preserve versions. In GitHub, open **History** on the file to inspect previous commits. To undo a change, use **Revert** on the relevant commit, or restore the prior file contents and commit that as a new change. A new commit will trigger a Pages redeployment.
+Commit changes to `index.html` to preserve versions. In GitHub, open **History** on the file to inspect previous commits. To undo a change, use **Revert** on the relevant commit, or restore the prior file contents and commit that as a new change. A new commit will trigger a Pages redeployment. The app's service worker uses a versioned cache; when changing the app shell, increment the cache name in `sw.js` (for example, `shift-static-v2` to `shift-static-v3`) so installed copies fetch the new files. On a phone, fully close and reopen the installed app, then reload. If it remains stale, open the Pages URL in the browser and reload, or remove and re-add the Home Screen install. Export your local log before removing site data or resetting the browser.
 
 ## Important storage behavior
 
