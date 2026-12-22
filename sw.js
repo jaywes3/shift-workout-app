@@ -1,4 +1,4 @@
-const CACHE = 'shift-static-v2';
+const CACHE = 'shift-static-v8';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon.png', './icon-192.png', './icon-180.png'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(FILES)));
